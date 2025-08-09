@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566693473597",
+    "project_id": "signin-15cfc",
+    "storage_bucket": "signin-15cfc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566693473597:android:1242de2465ec1434c6e954",
+        "android_client_info": {
+          "package_name": "com.example.signin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6t3CPfwI44uhHhALfWrMYu1vxX-wNJKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
